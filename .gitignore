@@ -1,0 +1,15 @@
+# IDE
+.idea/
+.vscode/
+
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data and artifacts
+data/
+*.npy
+*.pt
